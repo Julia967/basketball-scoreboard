@@ -1,0 +1,51 @@
+@font-face {
+  font-family: "CursedTimerUlil";
+  src: url("/Users/julialundberg/Desktop/basketball scoreboard/CursedTimerUlil.ttf");
+}
+
+body {
+    margin: 0;
+    background: #1B244A;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h3 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+    font-size: 40px;
+}
+
+h2 {
+    width: 155px;
+    height: 120px;
+    background: #080001;
+    font-family: CursedTimerUlil;
+    color: #F94F6D;
+    font-size: 90px;
+    margin: 0px 0px 26px 0px;
+    text-align: center;
+    line-height: 120px;
+    border-radius: 5px;
+}
+
+#score-btn {
+    font-family: CursedTimerUlil;
+    font-size: 18px;
+    color: #9AABD8;
+    width: 45px;
+    height: 45px;
+    background: none;
+    border: 2px solid #9AABD8;
+    border-radius: 5px;
+
+}
+
+
+
